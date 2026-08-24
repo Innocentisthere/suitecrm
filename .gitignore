@@ -1,0 +1,17 @@
+# Логи и временные файлы
+/cache/
+/upload/
+/public/legacy/cache/
+/public/legacy/upload/
+*.log
+suitecrm.log
+
+config.php
+config_override.php
+/public/legacy/config.php
+/public/legacy/config_override.php
+
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
