@@ -435,7 +435,7 @@ function getModuleField(
         }
 
         // load SugarFieldHandler to render the field tpl file
-        static $sfh;
+        // static $sfh;
 
         if (!isset($sfh)) {
             require_once('include/SugarFields/SugarFieldHandler.php');
